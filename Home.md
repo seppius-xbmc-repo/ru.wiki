@@ -17,7 +17,7 @@
 * [Aсe Stream Media](https://4pda.ru/forum/index.php?showtopic=737440)  форум 4PDA
 * [Настройка](https://4pda.ru/forum/index.php?showtopic=844003&view=findpost&p=65030800) движка AceStream
 * [Плагин NOXBIT](http://4pda.ru/forum/index.php?showtopic=823683&st=2160#entry68633119) LibreELEC 8.x (Kodi 17 Krypton)
-* [Ares Wizard](http://www.wirelesshack.org/how-to-install-ares-wizard-kodi-17-krypton.html) плагин Мастер настроек Kodi
+* [Ares Wizard](http://www.wirelesshack.org/how-to-install-ares-wizard-kodi-17-krypton.html) плагин Мастер настроек Kodi (буфер Kodi>player)
 * [Выбор](http://4pda.ru/forum/index.php?showtopic=823683) андроид медиаплеера для LibreELEC
 
 
