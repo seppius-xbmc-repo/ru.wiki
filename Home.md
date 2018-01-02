@@ -10,14 +10,16 @@
 * [Форум](http://4pda.ru/forum/index.php?showtopic=359930) инструкции для KodiTV 4PDA
 * [Зеркало](http://mirrors.kodi.tv/) для загрузок различных версий Kodi TV
 * [Seppius-xbmc-repo](https://github.com/seppius-xbmc-repo/ru) плагины русского сообщества
-* [PPA Nikolay Voronov](https://launchpad.net/~nkvoronov) Kodi Ubuntu
+### Торрент ТВ
 * [Ace Stream](https://askubuntu.com/questions/763364/how-to-watch-acestream-sopcast-ubuntu-16-04-lts) Ubuntu 16.04
 * [Torrent TV ](http://torrent-tv.ru/viewing_on_android.php) Android
 * [Torrent TV](https://4pda.ru/forum/index.php?showtopic=475894) форум 4PDA
 * [Aсe Stream Media](https://4pda.ru/forum/index.php?showtopic=737440)  форум 4PDA
 * [Настройка](https://4pda.ru/forum/index.php?showtopic=844003&view=findpost&p=65030800) движка AceStream
 * [Плагин NOXBIT](http://4pda.ru/forum/index.php?showtopic=823683&st=2160#entry68633119) LibreELEC 8.x (Kodi 17 Krypton)
+### Мастер плагин для новичков "не программеров" 
 * [Ares Wizard](http://www.wirelesshack.org/how-to-install-ares-wizard-kodi-17-krypton.html) плагин Мастер настроек Kodi (буфер Kodi>player)
+### Железо для KodiTV android:
 * [Выбор](http://4pda.ru/forum/index.php?showtopic=823683) андроид медиаплеера для LibreELEC
 
 ### Видео обзоры по настройке KodiTV:
@@ -26,7 +28,8 @@
 * [Kodi - PVR IPTV Simple Client /playlistLoader](https://www.youtube.com/watch?v=m4VrDuZysSQ) загрузка персонального плейлиста
 * [Плейлист Ace Stream на Kodi (Ace Stream и Noxbit)](https://www.youtube.com/watch?v=OMtBv46g2mU)
 * [Торрент ТВ на ПК и Kodi через Noxbit](https://www.youtube.com/watch?v=EsZdC0Ecoiw)
-### Неофициальные сборки
+### Неофициальные сборки KodiTV:
+* [PPA Nikolay Voronov](https://launchpad.net/~nkvoronov) Kodi Ubuntu
 * [Сборки](http://voakkodi.wixsite.com/mykodi) Voak XBMC/KodiTV
 * [Сборка Yatsek](https://www.youtube.com/watch?v=izjGYdEm3iA)и её [настройка](https://www.youtube.com/watch?v=xZOL4W8rwWg)
 * [Добавление контента](https://www.youtube.com/watch?v=blqTM5cf6o8) в Избранное (сборка от Yatsek) с помощью super favourites
