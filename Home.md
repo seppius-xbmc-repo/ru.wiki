@@ -14,7 +14,7 @@
 * [Kodi log](https://howtomediacenter.com/en/how-to-check-kodi-log-file/) Прежде чем задать вопрос, скопируйте свой kodi.log в https://paste.ubuntu.com/. Полученную ссылку приложите к вопросу.
 ### Инструкции по настройкам Kodi 17:
 * [KODI 17.0 - Krypton. Настройка.](http://xn--d1aikkhghi.xn--p1ai/php_all/unix_php/linux_016_kodi17_part1.php)
-* [Репозиторий дополнений](http://xn--d1aikkhghi.xn--p1ai/php_all/unix_php/linux_016_kodi17_part2.php)  Скачать [Seppius-xbmc-repo/ru](https://github.com/seppius-xbmc-repo/ru)
+* [Репозиторий дополнений](http://xn--d1aikkhghi.xn--p1ai/php_all/unix_php/linux_016_kodi17_part2.php)  Скачать [Seppius-xbmc-repo/ru](https://github.com/seppius-xbmc-repo/ru/blob/master/repository.seppius/repository.seppius-1.0.1.zip?raw=true)
 * [Дополнения](http://xn--d1aikkhghi.xn--p1ai/php_all/unix_php/linux_016_kodi17_part3.php)
 * [Kodi IPTV](http://xn--d1aikkhghi.xn--p1ai/php_all/unix_php/linux_016_kodi17_part4.php)
 * [Менеджер файлов](http://xn--d1aikkhghi.xn--p1ai/php_all/unix_php/linux_016_kodi17_part5.php)
