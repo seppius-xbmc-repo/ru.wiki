@@ -3,7 +3,7 @@
 **Kodi TV** — бесплатный кроссплатформенный медиаплеер и программное обеспечение для организации HTPC с открытым исходным кодом. Графический интерфейс программы позволяет легко управлять видео файлами, фотографиями и музыкой, находящимися на компьютере, оптическом диске, в интернете или в локальной сети. Может управляться с помощью ПДУ. Популярная альтернатива Windows Media Center от Microsoft и Front Row от Apple. Kodi поддерживает пользовательские плагины и темы оформления. Первоначально Kodi создавался как медиа центр приложений для первого поколения Xbox. Но сейчас он поддерживает Linux, OS X (Snow Leopard, Leopard, Tiger, Apple TV), Apple iOS, Windows, Android и Raspberry Pi. До версии 14 проект назывался XBMC (от Xbox Media Center).
 
 
-### Ссылки:
+### Полезные сылки:
 * [Wiki](http://kodi.wiki/) официального Kodi TV
 * [Форум](http://xbmc.ru/forum/index.php) русского сообщества
 * [Форум](http://4pda.ru/forum/index.php?showtopic=359930) Kodi TV Android 4PDA
@@ -13,6 +13,9 @@
 * [Ace Stream](https://askubuntu.com/questions/763364/how-to-watch-acestream-sopcast-ubuntu-16-04-lts) Ubuntu 16.04
 * [Torrent TV ](http://torrent-tv.ru/viewing_on_android.php) Android
 * [Torrent TV](https://4pda.ru/forum/index.php?showtopic=475894) форум 4PDA
+* [ACe Stream Media](https://4pda.ru/forum/index.php?showtopic=737440)  форум 4PDA
 * [Настройка](https://4pda.ru/forum/index.php?showtopic=844003&view=findpost&p=65030800) движка AceStream
+* [Плагин NOXBIT](http://4pda.ru/forum/index.php?showtopic=823683&st=2160#entry68633119) LibreELEC 8.x (Kodi 17 Krypton)
+
 
 
