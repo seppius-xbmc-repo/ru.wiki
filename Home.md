@@ -33,11 +33,12 @@
 * [AlexELEC](http://www.alexelec.in.ua/faylyi/) сборки PC, RPI2,Amlogic MXQ S805, M8S+ S812
 * [Nikolay Voronov](https://launchpad.net/~nkvoronov) PPA Kodi Ubuntu
 * [Nikolay Voronov](https://drive.google.com/drive/folders/0ByrH4T4pZY9hcFktb1dBS2RQa0U) сборки LibreELEC, OpenELEC
+* [Сборка Yatsek Free](https://yadi.sk/d/nf-34ZHK3Qf5Nk) - оригинальные шрифты и прочее. Видео обзор ниже
 ### Видео обзоры персональных сборок:
 * [Сборки](http://voakkodi.wixsite.com/mykodi) Voak XBMC/KodiTV
 * [Сборка SB](https://www.youtube.com/watch?v=g11xMG0fAbQ)
 * [AlexElec](https://www.youtube.com/watch?v=snhlED2xKTo)
-* [Сборка Yatsek](https://www.youtube.com/watch?v=izjGYdEm3iA) и [настройка сборки](https://www.youtube.com/watch?v=xZOL4W8rwWg)
+* [Видео обзор Yatsek Free](https://www.youtube.com/watch?v=izjGYdEm3iA) и [Настройка сборки](https://www.youtube.com/watch?v=xZOL4W8rwWg)
 * [Добавление контента](https://www.youtube.com/watch?v=blqTM5cf6o8) - персональные плейлисты в Избранном с помощью плагина Super favourites
 
 
