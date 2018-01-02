@@ -9,7 +9,7 @@
 * [Wiki](http://kodi.wiki/) официального форума Kodi TV
 * [Форум](http://xbmc.ru/forum/index.php) русского сообщества
 * [Форум](http://4pda.ru/forum/index.php?showtopic=359930) инструкции для KodiTV 4PDA
-* [Зеркало](http://mirrors.kodi.tv/) для загрузок различных версий Kodi TV
+* [Зеркало](http://mirrors.kodi.tv/) для загрузок различных официальных версий Kodi TV
 * [Seppius-xbmc-repo](https://github.com/seppius-xbmc-repo/ru) плагины русского сообщества
 ### Торрент ТВ
 * [Ace Stream](https://askubuntu.com/questions/763364/how-to-watch-acestream-sopcast-ubuntu-16-04-lts) Ubuntu 16.04
