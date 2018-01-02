@@ -8,7 +8,11 @@
 * [Форум](http://xbmc.ru/forum/index.php) русского сообщества
 * [Форум](http://4pda.ru/forum/index.php?showtopic=359930) Kodi TV Android 4PDA
 * [Зеркало](http://mirrors.kodi.tv/) для загрузок различных версий Kodi TV
-* [PPA Nikolay Voronov](https://launchpad.net/~nkvoronov) Kodi Ubuntu
 * [Seppius-xbmc-repo](https://github.com/seppius-xbmc-repo/ru) плагины русского сообщества
+* [PPA Nikolay Voronov](https://launchpad.net/~nkvoronov) Kodi Ubuntu
+* [Ace Stream](https://askubuntu.com/questions/763364/how-to-watch-acestream-sopcast-ubuntu-16-04-lts) Ubuntu 16.04
+* [Torrent TV ](http://torrent-tv.ru/viewing_on_android.php) Android
+* [Torrent TV](https://4pda.ru/forum/index.php?showtopic=475894) форум 4PDA
+* [Настройка](https://4pda.ru/forum/index.php?showtopic=844003&view=findpost&p=65030800) движка AceStream
 
 
