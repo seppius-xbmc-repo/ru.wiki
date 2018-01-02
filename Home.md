@@ -4,7 +4,10 @@
 
 
 ### Ссылки:
+* [Wiki](http://kodi.wiki/) официального Kodi TV
 * [Форум](http://xbmc.ru/forum/index.php) русского сообщества
+* [Форум](http://4pda.ru/forum/index.php?showtopic=359930) Kodi TV Android 4PDA
+* [Зеркало](http://mirrors.kodi.tv/) для загрузок различных версий Kodi TV
 * [PPA Nikolay Voronov](https://launchpad.net/~nkvoronov) Kodi Ubuntu
 * [Seppius-xbmc-repo](https://github.com/seppius-xbmc-repo/ru) плагины русского сообщества
 
