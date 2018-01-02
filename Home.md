@@ -32,13 +32,13 @@
 * [Seppius-xbmc-repo](https://github.com/seppius-xbmc-repo/ru) плагины русского сообщества
 * [AlexELEC](http://www.alexelec.in.ua/faylyi/) сборки PC, RPI2,Amlogic MXQ S805, M8S+ S812
 * [Nikolay Voronov](https://launchpad.net/~nkvoronov) PPA Kodi Ubuntu
-* [Nikolay Voronov](https://drive.google.com/drive/folders/0ByrH4T4pZY9hcFktb1dBS2RQa0U)сборки LibreELEC, OpenELEC
+* [Nikolay Voronov](https://drive.google.com/drive/folders/0ByrH4T4pZY9hcFktb1dBS2RQa0U) сборки LibreELEC, OpenELEC
 ### Видео обзоры персональных сборок:
 * [Сборки](http://voakkodi.wixsite.com/mykodi) Voak XBMC/KodiTV
 * [Сборка SB](https://www.youtube.com/watch?v=g11xMG0fAbQ)
 * [AlexElec](https://www.youtube.com/watch?v=snhlED2xKTo)
 * [Сборка Yatsek](https://www.youtube.com/watch?v=izjGYdEm3iA) и [настройка сборки](https://www.youtube.com/watch?v=xZOL4W8rwWg)
-* [Добавление контента](https://www.youtube.com/watch?v=blqTM5cf6o8) персональные плейлисты в Избранное с помощью плагина Super favourites
+* [Добавление контента](https://www.youtube.com/watch?v=blqTM5cf6o8) - персональные плейлисты в Избранном с помощью плагина Super favourites
 
 
 
