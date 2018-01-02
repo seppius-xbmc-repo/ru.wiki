@@ -8,6 +8,10 @@
 * [Форум](http://xbmc.ru/forum/index.php) русского сообщества
 * [Форум](http://4pda.ru/forum/index.php?showtopic=359930) KodiTV 4PDA
 * [ALexElec](http://forum.alexelec.in.ua/index.php) форум
+### Инструкции по настройкам:
+* [Kodi 16 Первоначальная настройка](https://mediapure.ru/domashnij-kinoteatr-komponenty/nastrojka-kodi-pervonachalnaya-konfiguraciya-mediacentra/)
+* [KODI 17.0 - Krypton. Настройка.](http://xn--d1aikkhghi.xn--p1ai/php_all/unix_php/linux_016_kodi17_part1.php)
+* [Андроид Kodi IPTV](https://nettech.ua/news/nastroyka-android-prilodjenija-kodi-v-redjime-prosmotra-iptv-s-perekljucheniem-tv-kanalov-v-odin-klik)
 ### Торрент ТВ
 * [Ace Stream](https://askubuntu.com/questions/763364/how-to-watch-acestream-sopcast-ubuntu-16-04-lts) Ubuntu 16.04
 * [Torrent TV ](http://torrent-tv.ru/viewing_on_android.php) Android
