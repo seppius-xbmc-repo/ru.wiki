@@ -27,6 +27,7 @@
 * [Kodi - PVR IPTV Simple Client /playlistLoader](https://www.youtube.com/watch?v=m4VrDuZysSQ) загрузка персонального плейлиста
 * [Плейлист Ace Stream на Kodi (Ace Stream и Noxbit)](https://www.youtube.com/watch?v=OMtBv46g2mU)
 * [Торрент ТВ на ПК и Kodi через Noxbit](https://www.youtube.com/watch?v=EsZdC0Ecoiw)
+* [Ответы на ваши вопросы](https://www.youtube.com/results?search_query=kodi+yatsek)
 ### Неофициальные сборки KodiTV:
 * [PPA Nikolay Voronov](https://launchpad.net/~nkvoronov) Kodi Ubuntu
 * [Сборки](http://voakkodi.wixsite.com/mykodi) Voak XBMC/KodiTV
