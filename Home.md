@@ -26,7 +26,7 @@
 * [Плейлист Ace Stream на Kodi (Ace Stream и Noxbit)](https://www.youtube.com/watch?v=OMtBv46g2mU)
 * [Торрент ТВ на ПК и Kodi через Noxbit](https://www.youtube.com/watch?v=EsZdC0Ecoiw)
 * [Ответы на ваши вопросы](https://www.youtube.com/results?search_query=kodi+yatsek)
-### Официальный Kodi TV:
+### Официальные сборки Kodi TV:
 * [Зеркало](http://mirrors.kodi.tv/) для загрузок различных официальных версий Kodi TV
 ### Неофициальные ресурсы для загрузки:
 * [Seppius-xbmc-repo](https://github.com/seppius-xbmc-repo/ru) плагины русского сообщества
