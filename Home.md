@@ -11,7 +11,7 @@
 ### Инструкция по настройкам Kodi 16:
 * [Kodi 16 ](https://mediapure.ru/domashnij-kinoteatr-komponenty/nastrojka-kodi-pervonachalnaya-konfiguraciya-mediacentra/) Первоначальная настройка
 ### Инструкции по настройкам Kodi 17:
-* [KODI 17.0 - Krypton. Настройка.](http://xn--d1aikkhghi.xn--p1ai/php_all/unix_php/linux_016_kodi17_part1.php) Ubuntu
+* [KODI 17.0 - Krypton. Настройка.](http://xn--d1aikkhghi.xn--p1ai/php_all/unix_php/linux_016_kodi17_part1.php)
 * [Репозиторий дополнений](http://xn--d1aikkhghi.xn--p1ai/php_all/unix_php/linux_016_kodi17_part2.php)
 * [Дополнения](http://xn--d1aikkhghi.xn--p1ai/php_all/unix_php/linux_016_kodi17_part3.php)
 * [Kodi IPTV](http://xn--d1aikkhghi.xn--p1ai/php_all/unix_php/linux_016_kodi17_part4.php)
