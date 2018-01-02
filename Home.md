@@ -2,14 +2,12 @@
 [[https://github.com/seppius-xbmc-repo/ru/blob/master/repository.seppius/icon.png|alt=Seppius]] 
 **Kodi TV** — бесплатный кроссплатформенный медиаплеер и программное обеспечение для организации HTPC с открытым исходным кодом. Графический интерфейс программы позволяет легко управлять видео файлами, фотографиями и музыкой, находящимися на компьютере, оптическом диске, в интернете или в локальной сети. Может управляться с помощью ПДУ. Популярная альтернатива Windows Media Center от Microsoft и Front Row от Apple. Kodi поддерживает пользовательские плагины и темы оформления. Первоначально Kodi создавался как медиа центр приложений для первого поколения Xbox. Но сейчас он поддерживает Linux, OS X (Snow Leopard, Leopard, Tiger, Apple TV), Apple iOS, Windows, Android и Raspberry Pi. До версии 14 проект назывался XBMC (от Xbox Media Center).
 
-### Форумы, инструкции, загрузки:
+### Форумы, инструкции:
 * [Forum Kodi TV](https://forum.kodi.tv/) официальный форум Kodi TV
 * [Wiki](http://kodi.wiki/) официального форума Kodi TV
 * [Форум](http://xbmc.ru/forum/index.php) русского сообщества
 * [Форум](http://4pda.ru/forum/index.php?showtopic=359930) инструкции для KodiTV 4PDA
 * [ALexElec](http://forum.alexelec.in.ua/index.php) форум
-* [Зеркало](http://mirrors.kodi.tv/) для загрузок различных официальных версий Kodi TV
-* [Seppius-xbmc-repo](https://github.com/seppius-xbmc-repo/ru) плагины русского сообщества
 ### Торрент ТВ
 * [Ace Stream](https://askubuntu.com/questions/763364/how-to-watch-acestream-sopcast-ubuntu-16-04-lts) Ubuntu 16.04
 * [Torrent TV ](http://torrent-tv.ru/viewing_on_android.php) Android
@@ -21,7 +19,6 @@
 * [Ares Wizard](http://www.wirelesshack.org/how-to-install-ares-wizard-kodi-17-krypton.html) плагин Мастер настроек Kodi (буфер Kodi>player)
 ### Железо для KodiTV android:
 * [Выбор](http://4pda.ru/forum/index.php?showtopic=823683) андроид медиаплеера для LibreELEC
-
 ### Видео обзоры по настройке KodiTV:
 * [Что такое Kodi](https://www.youtube.com/watch?v=NhdC3PSJGq8) (краткий обзор)
 * [Настройка Kodi SmartTV Android](https://www.youtube.com/watch?v=7Trexx20Gzs)
@@ -29,9 +26,14 @@
 * [Плейлист Ace Stream на Kodi (Ace Stream и Noxbit)](https://www.youtube.com/watch?v=OMtBv46g2mU)
 * [Торрент ТВ на ПК и Kodi через Noxbit](https://www.youtube.com/watch?v=EsZdC0Ecoiw)
 * [Ответы на ваши вопросы](https://www.youtube.com/results?search_query=kodi+yatsek)
-### Неофициальные сборки KodiTV:
-* [PPA Nikolay Voronov](https://launchpad.net/~nkvoronov) Kodi Ubuntu
-* [Николай Воронов ](https://drive.google.com/drive/folders/0ByrH4T4pZY9hcFktb1dBS2RQa0U)сборки LibreELEC, OpenELEC
+### Официальный Kodi TV:
+* [Зеркало](http://mirrors.kodi.tv/) для загрузок различных официальных версий Kodi TV
+### Неофициальные ресурсы для загрузки:
+* [Seppius-xbmc-repo](https://github.com/seppius-xbmc-repo/ru) плагины русского сообщества
+* [AlexELEC](http://www.alexelec.in.ua/faylyi/) сборки PC, RPI2,Amlogic MXQ S805, M8S+ S812
+* [Nikolay Voronov](https://launchpad.net/~nkvoronov) PPA Kodi Ubuntu
+* [Nikolay Voronov](https://drive.google.com/drive/folders/0ByrH4T4pZY9hcFktb1dBS2RQa0U)сборки LibreELEC, OpenELEC
+### Видео обзоры персональных сборок:
 * [Сборки](http://voakkodi.wixsite.com/mykodi) Voak XBMC/KodiTV
 * [Сборка SB](https://www.youtube.com/watch?v=g11xMG0fAbQ)
 * [AlexElec](https://www.youtube.com/watch?v=snhlED2xKTo)
