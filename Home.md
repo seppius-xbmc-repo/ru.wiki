@@ -23,11 +23,12 @@
 ### Видео обзоры по настройке KodiTV:
 * [Что такое Kodi](https://www.youtube.com/watch?v=NhdC3PSJGq8) (краткий обзор)
 * [Настройка Kodi SmartTV Android](https://www.youtube.com/watch?v=7Trexx20Gzs)
-* [Добавление контента](https://www.youtube.com/watch?v=blqTM5cf6o8) в Избранное (сборка от Yatsek) с помощью super favourites
+* [Kodi - PVR IPTV Simple Client /playlistLoader](https://www.youtube.com/watch?v=m4VrDuZysSQ) загрузка персонального плейлиста
+* [Плейлист Ace Stream на Kodi (Ace Stream и Noxbit)](https://www.youtube.com/watch?v=OMtBv46g2mU)
 ### Неофициальные сборки
 * [Сборки](http://voakkodi.wixsite.com/mykodi) Voak XBMC/KodiTV
 * [Сборка Yatsek](https://www.youtube.com/watch?v=izjGYdEm3iA)и её [настройка](https://www.youtube.com/watch?v=xZOL4W8rwWg)
-*
+* [Добавление контента](https://www.youtube.com/watch?v=blqTM5cf6o8) в Избранное (сборка от Yatsek) с помощью super favourites
 
 
 
