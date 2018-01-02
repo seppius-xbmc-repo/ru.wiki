@@ -31,10 +31,6 @@
 * [Aсe Stream Media](https://4pda.ru/forum/index.php?showtopic=737440)  форум 4PDA
 * [Настройка](https://4pda.ru/forum/index.php?showtopic=844003&view=findpost&p=65030800) движка AceStream
 * [Плагин NOXBIT](http://4pda.ru/forum/index.php?showtopic=823683&st=2160#entry68633119) LibreELEC 8.x (Kodi 17 Krypton)
-### Мастер плагин для новичков "не программеров" 
-* [Ares Wizard](http://www.wirelesshack.org/how-to-install-ares-wizard-kodi-17-krypton.html) плагин Мастер настроек Kodi (буфер Kodi>player)
-### Железо для KodiTV android:
-* [Выбор](http://4pda.ru/forum/index.php?showtopic=823683) андроид медиаплеера для LibreELEC
 ### Видео обзоры по настройке KodiTV:
 * [Что такое Kodi](https://www.youtube.com/watch?v=NhdC3PSJGq8) (краткий обзор)
 * [Настройка Kodi SmartTV Android](https://www.youtube.com/watch?v=7Trexx20Gzs)
@@ -56,6 +52,10 @@
 * [AlexElec](https://www.youtube.com/watch?v=snhlED2xKTo)
 * [Видео обзор Yatsek Free](https://www.youtube.com/watch?v=izjGYdEm3iA) и [Настройка сборки](https://www.youtube.com/watch?v=xZOL4W8rwWg)
 * [Добавление контента](https://www.youtube.com/watch?v=blqTM5cf6o8) - персональные плейлисты в Избранном с помощью плагина Super favourites
+### Мастер плагин для новичков "не программеров" 
+* [Ares Wizard](http://www.wirelesshack.org/how-to-install-ares-wizard-kodi-17-krypton.html) плагин Мастер настроек Kodi (буфер Kodi>player)
+### Железо для KodiTV android:
+* [Выбор](http://4pda.ru/forum/index.php?showtopic=823683) андроид медиаплеера для LibreELEC
 
 
 
