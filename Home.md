@@ -18,6 +18,7 @@
 * [Менеджер файлов](http://xn--d1aikkhghi.xn--p1ai/php_all/unix_php/linux_016_kodi17_part5.php)
 * [Просмотр торрентов](http://xn--d1aikkhghi.xn--p1ai/php_all/unix_php/linux_016_kodi17_part6.php)
 * [Медиатека](http://xn--d1aikkhghi.xn--p1ai/php_all/unix_php/linux_016_kodi17_part7.php)
+* [Как пользоваться Kodi](https://losst.ru/kak-polzovatsya-kodi)
 ### Инструкция по настройкам Kodi андроид:
 * [Андроид Kodi IPTV](https://nettech.ua/news/nastroyka-android-prilodjenija-kodi-v-redjime-prosmotra-iptv-s-perekljucheniem-tv-kanalov-v-odin-klik)
 ### Торрент ТВ
