@@ -45,6 +45,7 @@
 * [AlexELEC](http://www.alexelec.in.ua/faylyi/) сборки PC, RPI2,Amlogic MXQ S805, M8S+ S812
 * [Nikolay Voronov](https://launchpad.net/~nkvoronov) PPA Kodi Ubuntu
 * [Nikolay Voronov](https://drive.google.com/drive/folders/0ByrH4T4pZY9hcFktb1dBS2RQa0U) сборки LibreELEC, OpenELEC
+* [Kerber](http://amlinux.ru/image/) сборки Amlinux OpenELEC
 * [Yatsek Free](https://yadi.sk/d/nf-34ZHK3Qf5Nk) - Сборка, оригинальные шрифты и прочее. Видео обзор см.ниже
 ### Видео обзоры персональных сборок:
 * [Сборки](http://voakkodi.wixsite.com/mykodi) Voak XBMC/KodiTV
