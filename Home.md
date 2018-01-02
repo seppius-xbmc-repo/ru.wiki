@@ -8,9 +8,17 @@
 * [Форум](http://xbmc.ru/forum/index.php) русского сообщества
 * [Форум](http://4pda.ru/forum/index.php?showtopic=359930) KodiTV 4PDA
 * [ALexElec](http://forum.alexelec.in.ua/index.php) форум
-### Инструкции по настройкам:
-* [Kodi 16 Первоначальная настройка](https://mediapure.ru/domashnij-kinoteatr-komponenty/nastrojka-kodi-pervonachalnaya-konfiguraciya-mediacentra/)
-* [KODI 17.0 - Krypton. Настройка.](http://xn--d1aikkhghi.xn--p1ai/php_all/unix_php/linux_016_kodi17_part1.php)
+### Инструкция по настройкам Kodi 16:
+* [Kodi 16 ](https://mediapure.ru/domashnij-kinoteatr-komponenty/nastrojka-kodi-pervonachalnaya-konfiguraciya-mediacentra/) Первоначальная настройка
+### Инструкции по настройкам Kodi 17:
+* [KODI 17.0 - Krypton. Настройка.](http://xn--d1aikkhghi.xn--p1ai/php_all/unix_php/linux_016_kodi17_part1.php) Ubuntu
+* [Репозиторий дополнений](http://xn--d1aikkhghi.xn--p1ai/php_all/unix_php/linux_016_kodi17_part2.php)
+* [Дополнения](http://xn--d1aikkhghi.xn--p1ai/php_all/unix_php/linux_016_kodi17_part3.php)
+* [Kodi IPTV](http://xn--d1aikkhghi.xn--p1ai/php_all/unix_php/linux_016_kodi17_part4.php)
+* [Менеджер файлов](http://xn--d1aikkhghi.xn--p1ai/php_all/unix_php/linux_016_kodi17_part5.php)
+* [Просмотр торрентов](http://xn--d1aikkhghi.xn--p1ai/php_all/unix_php/linux_016_kodi17_part6.php)
+* [Медиатека](http://xn--d1aikkhghi.xn--p1ai/php_all/unix_php/linux_016_kodi17_part7.php)
+### Инструкция по настройкам Kodi андроид:
 * [Андроид Kodi IPTV](https://nettech.ua/news/nastroyka-android-prilodjenija-kodi-v-redjime-prosmotra-iptv-s-perekljucheniem-tv-kanalov-v-odin-klik)
 ### Торрент ТВ
 * [Ace Stream](https://askubuntu.com/questions/763364/how-to-watch-acestream-sopcast-ubuntu-16-04-lts) Ubuntu 16.04
