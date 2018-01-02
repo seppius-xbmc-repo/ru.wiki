@@ -31,7 +31,7 @@
 * [PPA Nikolay Voronov](https://launchpad.net/~nkvoronov) Kodi Ubuntu
 * [Сборки](http://voakkodi.wixsite.com/mykodi) Voak XBMC/KodiTV
 * [Сборка Yatsek](https://www.youtube.com/watch?v=izjGYdEm3iA) и [настройка сборки](https://www.youtube.com/watch?v=xZOL4W8rwWg)
-* [Добавление контента](https://www.youtube.com/watch?v=blqTM5cf6o8) в Избранное (сборка от Yatsek) с помощью super favourites
+* [Добавление контента](https://www.youtube.com/watch?v=blqTM5cf6o8) в Избранное с помощью super favourites
 
 
 
