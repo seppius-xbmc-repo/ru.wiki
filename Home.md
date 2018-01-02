@@ -7,6 +7,7 @@
 * [Wiki](http://kodi.wiki/) официального форума Kodi TV
 * [Форум](http://xbmc.ru/forum/index.php) русского сообщества
 * [Форум](http://4pda.ru/forum/index.php?showtopic=359930) инструкции для KodiTV 4PDA
+* [ALexElec](http://forum.alexelec.in.ua/index.php) форум
 * [Зеркало](http://mirrors.kodi.tv/) для загрузок различных официальных версий Kodi TV
 * [Seppius-xbmc-repo](https://github.com/seppius-xbmc-repo/ru) плагины русского сообщества
 ### Торрент ТВ
@@ -30,6 +31,7 @@
 * [Ответы на ваши вопросы](https://www.youtube.com/results?search_query=kodi+yatsek)
 ### Неофициальные сборки KodiTV:
 * [PPA Nikolay Voronov](https://launchpad.net/~nkvoronov) Kodi Ubuntu
+* [Николай Воронов ](https://drive.google.com/drive/folders/0ByrH4T4pZY9hcFktb1dBS2RQa0U)сборки LibreELEC, OpenELEC
 * [Сборки](http://voakkodi.wixsite.com/mykodi) Voak XBMC/KodiTV
 * [Сборка SB](https://www.youtube.com/watch?v=g11xMG0fAbQ)
 * [AlexElec](https://www.youtube.com/watch?v=snhlED2xKTo)
