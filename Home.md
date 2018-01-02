@@ -19,7 +19,16 @@
 * [Плагин NOXBIT](http://4pda.ru/forum/index.php?showtopic=823683&st=2160#entry68633119) LibreELEC 8.x (Kodi 17 Krypton)
 * [Ares Wizard](http://www.wirelesshack.org/how-to-install-ares-wizard-kodi-17-krypton.html) плагин Мастер настроек Kodi (буфер Kodi>player)
 * [Выбор](http://4pda.ru/forum/index.php?showtopic=823683) андроид медиаплеера для LibreELEC
+
+### Видео обзоры по настройке KodiTV:
+* [Что такое Kodi](https://www.youtube.com/watch?v=NhdC3PSJGq8) (краткий обзор)
+* [Настройка Kodi SmartTV Android](https://www.youtube.com/watch?v=7Trexx20Gzs)
+* [Добавление контента](https://www.youtube.com/watch?v=blqTM5cf6o8) в Избранное (сборка от Yatsek) с помощью super favourites
+### Неофициальные сборки
 * [Сборки](http://voakkodi.wixsite.com/mykodi) Voak XBMC/KodiTV
+* [Сборка Yatsek](https://www.youtube.com/watch?v=izjGYdEm3iA)и её [настройка](https://www.youtube.com/watch?v=xZOL4W8rwWg)
+*
+
 
 
 
