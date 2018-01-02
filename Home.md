@@ -11,7 +11,7 @@
 ### Инструкция по настройкам Kodi 16:
 * [Kodi 16 ](https://mediapure.ru/domashnij-kinoteatr-komponenty/nastrojka-kodi-pervonachalnaya-konfiguraciya-mediacentra/) Первоначальная настройка
 * [PVR IPTV simple client](http://help.telecom.by/_files/KODI-Help.pdf) на примере Телеком ТВ
-* [Kodi log](https://howtomediacenter.com/en/how-to-check-kodi-log-file/) Прежде чем задать вопрос, скопируйте свой kodi.log в https://paste.ubuntu.com/. Полученную ссылку приложите к вопросу.
+* [Kodi log](https://howtomediacenter.com/en/how-to-check-kodi-log-file/) Прежде чем задать вопрос, скопируйте свой kodi.log в https://pastebin.com. Полученную ссылку приложите к вопросу.
 ### Инструкции по настройкам Kodi 17:
 * [KODI 17.0 - Krypton. Настройка.](http://xn--d1aikkhghi.xn--p1ai/php_all/unix_php/linux_016_kodi17_part1.php)
 * [Репозиторий дополнений](http://xn--d1aikkhghi.xn--p1ai/php_all/unix_php/linux_016_kodi17_part2.php)  Скачать [Seppius-xbmc-repo/ru](https://github.com/seppius-xbmc-repo/ru/blob/master/repository.seppius/repository.seppius-1.0.1.zip?raw=true)
