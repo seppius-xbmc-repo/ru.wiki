@@ -6,7 +6,7 @@
 * [Forum Kodi TV](https://forum.kodi.tv/) официальный форум Kodi TV
 * [Wiki](http://kodi.wiki/) официального форума Kodi TV
 * [Форум](http://xbmc.ru/forum/index.php) русского сообщества
-* [Форум](http://4pda.ru/forum/index.php?showtopic=359930) KodiTV 4PDA
+* [Форум](http://4pda.ru/forum/index.php?showtopic=359930) Kodi TV 4PDA
 * [ALexElec](http://forum.alexelec.in.ua/index.php) форум
 ### Инструкция по настройкам Kodi 16:
 * [Kodi 16 ](https://mediapure.ru/domashnij-kinoteatr-komponenty/nastrojka-kodi-pervonachalnaya-konfiguraciya-mediacentra/) Первоначальная настройка
@@ -34,7 +34,7 @@
 * [Aсe Stream Media](https://4pda.ru/forum/index.php?showtopic=737440)  форум 4PDA
 * [Настройка](https://4pda.ru/forum/index.php?showtopic=844003&view=findpost&p=65030800) движка AceStream
 * [Плагин NOXBIT](http://4pda.ru/forum/index.php?showtopic=823683&st=2160#entry68633119) LibreELEC 8.x (Kodi 17 Krypton)
-### Видео обзоры по настройке KodiTV:
+### Видео обзоры по настройке Kodi TV:
 * [Что такое Kodi](https://www.youtube.com/watch?v=NhdC3PSJGq8) (краткий обзор)
 * [Настройка Kodi SmartTV Android](https://www.youtube.com/watch?v=7Trexx20Gzs)
 * [Kodi - PVR IPTV Simple Client /playlistLoader](https://www.youtube.com/watch?v=m4VrDuZysSQ) загрузка персонального плейлиста
@@ -51,7 +51,7 @@
 * [Seppius-xbmc-repo](https://github.com/seppius-xbmc-repo/ru) плагины русского сообщества
 * [Yatsek Free](https://yadi.sk/d/nf-34ZHK3Qf5Nk) - Сборка, оригинальные шрифты и прочее. Видео обзор см.ниже
 ### Видео обзоры персональных сборок:
-* [Сборки](http://voakkodi.wixsite.com/mykodi) Voak XBMC/KodiTV
+* [Сборки](http://voakkodi.wixsite.com/mykodi) Voak XBMC/Kodi TV
 * [Сборка SB](https://www.youtube.com/watch?v=g11xMG0fAbQ)
 * [AlexElec](https://www.youtube.com/watch?v=snhlED2xKTo)
 * [Видео обзор Yatsek Free](https://www.youtube.com/watch?v=izjGYdEm3iA) и [Настройка сборки](https://www.youtube.com/watch?v=xZOL4W8rwWg)
