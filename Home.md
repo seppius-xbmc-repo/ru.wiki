@@ -58,7 +58,7 @@
 * [Добавление контента](https://www.youtube.com/watch?v=blqTM5cf6o8) - персональные плейлисты в Избранном с помощью плагина Super favourites
 ### Мастер плагин для новичков "не программеров" 
 * [Ares Wizard](http://www.wirelesshack.org/how-to-install-ares-wizard-kodi-17-krypton.html) плагин Мастер настроек Kodi (буфер Kodi>player)
-### Железо для KodiTV android:
+### Железо для Kodi TV android:
 * [Выбор](http://4pda.ru/forum/index.php?showtopic=823683) андроид медиаплеера для LibreELEC
 
 
