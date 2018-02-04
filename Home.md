@@ -54,7 +54,7 @@
 * [Сборки](http://voakkodi.wixsite.com/mykodi) Voak XBMC/Kodi TV
 * [Сборка SB](https://www.youtube.com/watch?v=g11xMG0fAbQ)
 * [AlexElec](https://www.youtube.com/watch?v=snhlED2xKTo)
-* [Видео обзор Yatsek Free](https://www.youtube.com/watch?v=izjGYdEm3iA) и [Настройка сборки](https://www.youtube.com/watch?v=xZOL4W8rwWg)
+* [Видео обзор Yatsek Free](https://www.youtube.com/watch?v=izjGYdEm3iA)
 * [Добавление контента](https://www.youtube.com/watch?v=blqTM5cf6o8) - персональные плейлисты в Избранном с помощью плагина Super favourites
 ### Мастер плагин для новичков "не программеров" 
 * [Ares Wizard](http://www.wirelesshack.org/how-to-install-ares-wizard-kodi-17-krypton.html) плагин Мастер настроек Kodi (буфер Kodi>player)
