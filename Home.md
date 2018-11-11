@@ -34,6 +34,7 @@
 * [Aсe Stream Media](https://4pda.ru/forum/index.php?showtopic=737440)  форум 4PDA
 * [Настройка](https://4pda.ru/forum/index.php?showtopic=844003&view=findpost&p=65030800) движка AceStream
 * [Плагин NOXBIT](http://4pda.ru/forum/index.php?showtopic=823683&st=2160#entry68633119) LibreELEC 8.x (Kodi 17 Krypton)
+* [NOXBIT](http://xbmc.ru/forum/showpost.php?p=128182&postcount=1631) Ubuntu 18 mini 
 ### Видео обзоры по настройке Kodi TV:
 * [Что такое Kodi](https://www.youtube.com/watch?v=NhdC3PSJGq8) (краткий обзор)
 * [Настройка Kodi SmartTV Android](https://www.youtube.com/watch?v=7Trexx20Gzs)
