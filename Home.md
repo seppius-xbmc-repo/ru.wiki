@@ -31,6 +31,7 @@
 * [Ace Stream](https://askubuntu.com/questions/763364/how-to-watch-acestream-sopcast-ubuntu-16-04-lts) Ubuntu 16.04
 * [Torrent TV ](http://torrent-tv.ru/viewing_on_android.php) Android
 * [Torrent TV](https://4pda.ru/forum/index.php?showtopic=475894) форум 4PDA
+* [Torrent TV](http://xbmc.ru/forum/showthread.php?t=3508) форум XBMC.ru
 * [Aсe Stream Media](https://4pda.ru/forum/index.php?showtopic=737440)  форум 4PDA
 * [Настройка](https://4pda.ru/forum/index.php?showtopic=844003&view=findpost&p=65030800) движка AceStream
 * [Плагин NOXBIT](http://4pda.ru/forum/index.php?showtopic=823683&st=2160#entry68633119) LibreELEC 8.x (Kodi 17 Krypton)
