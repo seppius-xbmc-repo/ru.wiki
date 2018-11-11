@@ -29,6 +29,7 @@
 * [Андроид Kodi](https://nettech.ua/news/nastroyka-android-prilodjenija-kodi-v-redjime-prosmotra-iptv-s-perekljucheniem-tv-kanalov-v-odin-klik)
 ### Raspberry Pi 3
 * [Raspberry Pi 3: медиакомбайн KODI](http://codius.ru/articles/Raspberry_Pi_3_%D0%BC%D0%B5%D0%B4%D0%B8%D0%B0%D0%BA%D0%BE%D0%BC%D0%B1%D0%B0%D0%B9%D0%BD_KODI_%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0_%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0_%D1%83%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5_%D0%BF%D1%80%D0%BE%D0%B1%D0%BB%D0%B5%D0%BC)
+* [SMB - Raspberry pi3, Zyxel keenetic ultra, Windows 10](http://xbmc.ru/forum/showpost.php?p=118258&postcount=7)
 ### Торрент ТВ
 * [Ace Stream](https://askubuntu.com/questions/763364/how-to-watch-acestream-sopcast-ubuntu-16-04-lts) Ubuntu 16.04
 * [Torrent TV ](http://torrent-tv.ru/viewing_on_android.php) Android
