@@ -23,6 +23,8 @@
 * [Менеджер файлов](http://xn--d1aikkhghi.xn--p1ai/php_all/unix_php/linux_016_kodi17_part5.php)
 * [Просмотр торрентов](http://xn--d1aikkhghi.xn--p1ai/php_all/unix_php/linux_016_kodi17_part6.php)
 * [Медиатека](http://xn--d1aikkhghi.xn--p1ai/php_all/unix_php/linux_016_kodi17_part7.php)
+### Kodi 18:
+* [Kodi 18 особенности и улучшения](http://www.cnx-software.ru/2018/02/14/kodi-18-%D0%BE%D1%81%D0%BE%D0%B1%D0%B5%D0%BD%D0%BD%D0%BE%D1%81%D1%82%D0%B8-%D0%B8-%D1%83%D0%BB%D1%83%D1%87%D1%88%D0%B5%D0%BD%D0%B8%D1%8F-%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE-fosdem-2018/)
 ### Инструкция по настройкам Kodi в андроид:
 * [Андроид Kodi](https://nettech.ua/news/nastroyka-android-prilodjenija-kodi-v-redjime-prosmotra-iptv-s-perekljucheniem-tv-kanalov-v-odin-klik)
 ### Raspberry Pi 3
