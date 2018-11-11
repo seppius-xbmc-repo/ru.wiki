@@ -32,16 +32,16 @@
 * [Torrent TV ](http://torrent-tv.ru/viewing_on_android.php) Android
 * [Torrent TV](https://4pda.ru/forum/index.php?showtopic=475894) форум 4PDA
 * [Torrent TV](http://xbmc.ru/forum/showthread.php?t=3508) форум XBMC.ru
+* [Торрент ТВ на ПК и Kodi через Noxbit](https://www.youtube.com/watch?v=EsZdC0Ecoiw)
 * [Aсe Stream Media](https://4pda.ru/forum/index.php?showtopic=737440)  форум 4PDA
 * [Настройка](https://4pda.ru/forum/index.php?showtopic=844003&view=findpost&p=65030800) движка AceStream
 * [Плагин NOXBIT](http://4pda.ru/forum/index.php?showtopic=823683&st=2160#entry68633119) LibreELEC 8.x (Kodi 17 Krypton)
 * [NOXBIT](http://xbmc.ru/forum/showpost.php?p=128182&postcount=1631) Ubuntu 18 mini 
+* [Плейлист Ace Stream Kodi (Ace Stream и Noxbit)](https://www.youtube.com/watch?v=OMtBv46g2mU)
 ### Видео обзоры по настройке Kodi TV:
 * [Что такое Kodi](https://www.youtube.com/watch?v=NhdC3PSJGq8) (краткий обзор)
 * [Настройка Kodi SmartTV Android](https://www.youtube.com/watch?v=7Trexx20Gzs)
 * [Kodi - PVR IPTV Simple Client /playlistLoader](https://www.youtube.com/watch?v=m4VrDuZysSQ) загрузка персонального плейлиста
-* [Плейлист Ace Stream на Kodi (Ace Stream и Noxbit)](https://www.youtube.com/watch?v=OMtBv46g2mU)
-* [Торрент ТВ на ПК и Kodi через Noxbit](https://www.youtube.com/watch?v=EsZdC0Ecoiw)
 * [Ответы на ваши вопросы](https://www.youtube.com/results?search_query=kodi+yatsek)
 ### Официальные сборки Kodi TV:
 * [Зеркало](http://mirrors.kodi.tv/) для загрузок различных официальных версий Kodi TV
