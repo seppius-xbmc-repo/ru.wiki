@@ -15,14 +15,7 @@
 * [Плейлисты ОК  m3u](https://ok.ru/group/52669309649077/topic/66020839451573)
 * [Kodi log](https://howtomediacenter.com/en/how-to-check-kodi-log-file/) Прежде чем задать вопрос, скопируйте свой kodi.log в https://pastebin.com. Полученную ссылку приложите к вопросу.
 ### Инструкции по настройкам Kodi 17:
-* [KODI 17.0 - Krypton. Настройка.](http://xn--d1aikkhghi.xn--p1ai/php_all/unix_php/linux_016_kodi17_part1.php)
 * [Как пользоваться Kodi](https://losst.ru/kak-polzovatsya-kodi)
-* [Дополнения](http://xn--d1aikkhghi.xn--p1ai/php_all/unix_php/linux_016_kodi17_part3.php)
-* [Репозиторий дополнений](http://xn--d1aikkhghi.xn--p1ai/php_all/unix_php/linux_016_kodi17_part2.php)  Скачать [Seppius-xbmc-repo/ru](https://github.com/seppius-xbmc-repo/ru/blob/master/repository.seppius/repository.seppius-1.0.1.zip?raw=true)
-* [Kodi IPTV](http://xn--d1aikkhghi.xn--p1ai/php_all/unix_php/linux_016_kodi17_part4.php)
-* [Менеджер файлов](http://xn--d1aikkhghi.xn--p1ai/php_all/unix_php/linux_016_kodi17_part5.php)
-* [Просмотр торрентов](http://xn--d1aikkhghi.xn--p1ai/php_all/unix_php/linux_016_kodi17_part6.php)
-* [Медиатека](http://xn--d1aikkhghi.xn--p1ai/php_all/unix_php/linux_016_kodi17_part7.php)
 ### Kodi 18:
 * [Kodi 18 особенности и улучшения](http://www.cnx-software.ru/2018/02/14/kodi-18-%D0%BE%D1%81%D0%BE%D0%B1%D0%B5%D0%BD%D0%BD%D0%BE%D1%81%D1%82%D0%B8-%D0%B8-%D1%83%D0%BB%D1%83%D1%87%D1%88%D0%B5%D0%BD%D0%B8%D1%8F-%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE-fosdem-2018/)
 ### Инструкция по настройкам Kodi в андроид:
