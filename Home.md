@@ -26,6 +26,7 @@
 * [SMB - Raspberry Pi3, Zyxel keenetic ultra, Windows 10](http://xbmc.ru/forum/showpost.php?p=118258&postcount=7)
 ### Торрент ТВ
 * [Ace Stream](https://askubuntu.com/questions/763364/how-to-watch-acestream-sopcast-ubuntu-16-04-lts) Ubuntu 16.04
+* [Ace Stream](http://wiki.acestream.org/wiki/index.php/Download#Linux) Ubuntu all
 * [Torrent TV ](http://torrent-tv.ru/viewing_on_android.php) Android
 * [Torrent TV](https://4pda.ru/forum/index.php?showtopic=475894) форум 4PDA
 * [Torrent TV](http://xbmc.ru/forum/showthread.php?t=3508) форум XBMC.ru
